@@ -1,5 +1,24 @@
 [
   {
+    "id": "remote-tech-career-salary-hub-reddit-13",
+    "title": "r/personalfinance Stock Grants & 401k",
+    "platform": "Reddit",
+    "category": "Compensation",
+    "memberCount": "19,000,000+ members",
+    "description": "Evaluating equity grants (RSUs, ISOs), tax withholding strategies, 83(b) elections, and wealth management.",
+    "joinUrl": "https://www.reddit.com/r/personalfinance/",
+    "tags": [
+      "compensation",
+      "rsus",
+      "equity",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "remote-tech-career-salary-hub-discord-12",
     "title": "Devcord Tech Careers & Portfolio Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -570,24 +589,6 @@
     "lastUpdated": "2026-09-13"
   },
   {
-    "id": "remote-tech-career-salary-hub-reddit-13",
-    "title": "r/personalfinance Stock Grants & 401k",
-    "platform": "Reddit",
-    "category": "Compensation",
-    "memberCount": "19,000,000+ members",
-    "description": "Evaluating equity grants (RSUs, ISOs), tax withholding strategies, 83(b) elections, and wealth management.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "compensation",
-      "rsus",
-      "equity",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
     "id": "remote-tech-career-salary-hub-reddit-14",
     "title": "r/financialindependence FIRE & Equity Comp",
     "platform": "Reddit",
@@ -618,24 +619,6 @@
       "index-funds",
       "wealth",
       "forum"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
-  },
-  {
-    "id": "remote-tech-career-salary-hub-discord-16",
-    "title": "Capital Finance Discord",
-    "platform": "Discord",
-    "category": "Finance",
-    "memberCount": "40,000+ members",
-    "description": "Server discussing currency exchange risks, multi-currency banking, and international wire fees.",
-    "joinUrl": "https://www.reddit.com/r/personalfinance/",
-    "tags": [
-      "finance",
-      "banking",
-      "fx",
-      "discord"
     ],
     "verified": true,
     "featured": false,
