@@ -1,5 +1,23 @@
 [
   {
+    "id": "remote-tech-career-salary-hub-discord-23",
+    "title": "Go Language Remote Backend Discord",
+    "platform": "Discord",
+    "category": "Golang",
+    "memberCount": "90,000+ members",
+    "description": "Go developer server featuring high-paying remote backend and systems engineering job postings.",
+    "joinUrl": "https://discord.gg/golang",
+    "tags": [
+      "golang",
+      "backend-jobs",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "remote-tech-career-salary-hub-discord-22",
     "title": "Python Developers Official Discord",
     "platform": "Discord",
@@ -14,7 +32,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -757,23 +775,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "remote-tech-career-salary-hub-discord-23",
-    "title": "Go Language Remote Backend Discord",
-    "platform": "Discord",
-    "category": "Golang",
-    "memberCount": "90,000+ members",
-    "description": "Go developer server featuring high-paying remote backend and systems engineering job postings.",
-    "joinUrl": "https://discord.gg/golang",
-    "tags": [
-      "golang",
-      "backend-jobs",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "remote-tech-career-salary-hub-discord-24",
