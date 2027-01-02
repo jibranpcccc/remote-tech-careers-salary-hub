@@ -1,5 +1,24 @@
 [
   {
+    "id": "remote-tech-career-salary-hub-discord-26",
+    "title": "Tailwind CSS Remote UI Discord",
+    "platform": "Discord",
+    "category": "Tailwind",
+    "memberCount": "80,000+ members",
+    "description": "Frontend designers and UI engineers sharing remote work opportunities and design systems work.",
+    "joinUrl": "https://discord.gg/tailwind",
+    "tags": [
+      "tailwind",
+      "ui-jobs",
+      "remote",
+      "discord"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "remote-tech-career-salary-hub-discord-25",
     "title": "Vue Land Global Developers Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -813,24 +832,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "remote-tech-career-salary-hub-discord-26",
-    "title": "Tailwind CSS Remote UI Discord",
-    "platform": "Discord",
-    "category": "Tailwind",
-    "memberCount": "80,000+ members",
-    "description": "Frontend designers and UI engineers sharing remote work opportunities and design systems work.",
-    "joinUrl": "https://discord.gg/tailwind",
-    "tags": [
-      "tailwind",
-      "ui-jobs",
-      "remote",
-      "discord"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "remote-tech-career-salary-hub-telegram-27",
